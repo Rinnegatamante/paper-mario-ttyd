@@ -19,9 +19,10 @@ A native PSvita port of Paper Mario: The Thousand-Year Door, based on the [TTYD 
 ## How to Install
 
 1. Download and extract `PaperMarioTTYD-Vita.zip` from the Releases tab and install `PaperMarioTTYD.vpk`.
-2. Install `libshacccg.suprx` on the Vita if it is missing via [ShaRKBR33D installer](https://github.com/Rinnegatamante/ShaRKBR33D/releases).
-3. Use your own **European GameCube disc dump, `G8MP01` revision 0**. Install [Python 3.10 or later](https://www.python.org/downloads/) and extract a [Dolphin](https://dolphin-emu.org/download/) build containing `DolphinTool.exe`.
-4. Open PowerShell in the extracted release folder and run the preparation script with your paths.
+2. Install [CapUnlocker](https://github.com/GrapheneCt/CapUnlocker/tree/master).
+3. Install `libshacccg.suprx` on the Vita if it is missing via [ShaRKBR33D installer](https://github.com/Rinnegatamante/ShaRKBR33D/releases).
+4. Use your own **European GameCube disc dump, `G8MP01` revision 0**. Install [Python 3.10 or later](https://www.python.org/downloads/) and extract a [Dolphin](https://dolphin-emu.org/download/) build containing `DolphinTool.exe`.
+5. Open PowerShell in the extracted release folder and run the preparation script with your paths.
 
    ```powershell
    python .\tools\prepare_vita_data.py --image "C:\Games\TTYD PAL.rvz" --dolphin "C:\Dolphin\DolphinTool.exe"
