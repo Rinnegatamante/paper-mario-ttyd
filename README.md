@@ -38,6 +38,10 @@ A native PSvita port of Paper Mario: The Thousand-Year Door, based on the [TTYD 
 
 ## Changelog
 
+### v.1.0.1
+
+- Fixed several crashes instances caused by the renderer running out of rendertargets.
+
 ### v.1.0
 
 - Improved widescreen handling for some scenes strictly designed for 4:3.
