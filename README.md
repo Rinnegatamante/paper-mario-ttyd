@@ -38,6 +38,19 @@ A native PSvita port of Paper Mario: The Thousand-Year Door, based on the [TTYD 
 
 ## Changelog
 
+### v.1.1
+
+- Increased precompiled shaders cache coverage with new entries.
+- Updated vitaGL to latest private build bringing extra GPU and CPU workload optimizations.
+- Fixed an issue causing a spam of errors in the stdout, resulting in bad performances on devkits/testkits.
+- Fixed a stuttering issue when the ship turns over on arriving in Rogueport.
+- Fixed the ship and Toadsworth showing at the edge of the screen before their entrance in widescreen.
+- Mitigated z-fighting issues for nearby surfaces.
+- Fixed missing textures when paper peels away, such as the fence in Rogueport, the paper stairs underground and the posters in the Glitz Pit lobby.
+- Fixed five of the seven Crystal Stars not showing: Emerald, Gold, Ruby, Sapphire and Garnet. The star on Rawk Hawk's belt was missing for the same reason.
+- Fixed a crash in Chapter 2 after Flurrie blows the leaves off the secret entrance of the Great Tree.
+- Fixed crashes in Glitzville after Mario peeks into Grubba's office from the air duct.
+
 ### v.1.0.1
 
 - Fixed several crashes instances caused by the renderer running out of rendertargets.
